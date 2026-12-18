@@ -1,43 +1,84 @@
-# Hi, I'm Michael Baazov
+# Mihael Baazov
 
-Independent Security Researcher focused on authorized vulnerability analysis, Windows/Linux internals, detection engineering, and coordinated disclosure.
+**Independent Security Researcher · Windows & Linux Internals · Detection Engineering**
 
-I'm an early-career cybersecurity researcher building a public portfolio around defensive security research, public CVE analysis, lab-based testing, and blue-team detection content.
+I’m an independent security researcher based in Israel, focused on vulnerability analysis, operating system internals, and detection engineering.
 
-All research is conducted in isolated lab environments, on systems I own, or on systems where I have explicit authorization. My public work focuses on defensive outputs such as IOCs, Sigma rules, MITRE ATT&CK mapping, remediation notes, and technical writeups.
+My work includes investigating security vulnerabilities, analyzing patches, developing detection rules, and coordinating vulnerability disclosure with affected vendors.
 
----
+I maintain a dedicated security research environment for controlled testing and publish technical findings, defensive research, and remediation guidance.
 
-## What I'm Working On
+## Microsoft Security Research Acknowledgements
 
-- **C2 Behavior Detection Research** — Documentation-only blue-team research on network and endpoint indicators. No source code or binaries.
-- **Windows Implant Behavior Detection Research** — Defensive analysis of suspicious process, registry, and network artifacts. No source code, binaries, loaders, or deployment instructions.
-- **Home Security Lab** — Personal defensive security lab with segmentation, monitoring, firewalling, backup, and safe research isolation.
-- **Public CVE Analysis** — Reproducing patched CVEs in isolated labs and documenting root cause, impact, and defensive lessons.
+Microsoft Security Response Center (MSRC) has publicly acknowledged my contributions to the following Windows vulnerabilities.
 
----
+| CVE ID | Affected component | Published | Vendor |
+|---|---|---|---|
+| [CVE-2026-44815](https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-44815) | Windows DHCP Client | June 2026 | Microsoft |
+| [CVE-2026-69346](https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-69346) | Windows Print Spooler Components | September 2026 | Microsoft |
 
-## Certifications
+Both acknowledgements are available in the Microsoft Security Update Guide. The second advisory lists my first name as Michael and links directly to my LinkedIn profile.
 
-- Certified Hands-on Cyber Security Specialist + Linux — KERNELiOS, 506 hours
-- CCNA — In Progress
+## Research Interests
 
----
+- Windows and Linux internals
+- Vulnerability analysis and root cause investigation
+- Patch analysis and remediation validation
+- Endpoint and network detection engineering
+- Threat intelligence and behavioral analysis
+- Coordinated vulnerability disclosure
 
-## Skills & Tools
+## Featured Research & Projects
 
-`Wireshark` `Burp Suite` `Nmap` `Linux` `Python` `JavaScript` `C#` `C` `Assembly` `Bash` `Git` `VMware` `VirtualBox` `Sysmon` `Sigma` `MITRE ATT&CK`
+### [Detection Engineering Research](https://github.com/Agent1b/extrasploit-c2-detection-research)
 
----
+Research into observable network and endpoint behavior using telemetry collected in a controlled laboratory environment.
 
-## Responsible Research
+- Indicators of compromise (IOCs)
+- MITRE ATT&CK mapping
+- Sigma detection rules
+- Network and endpoint monitoring
 
-I do not perform unauthorized testing, credential theft, data exfiltration, malware deployment, persistence on third-party systems, or activity outside an approved scope.
+### [Home Security Lab](https://github.com/Agent1b/Home-Security-Lab)
 
-For active vendor reports, I follow coordinated vulnerability disclosure and withhold technical details until the vendor has provided guidance or a fix is available.
+A dedicated research infrastructure designed and built for security testing, network monitoring, and experimentation.
 
----
+- Network segmentation and isolation
+- Firewall configuration and traffic analysis
+- Security monitoring
+- Dedicated research environments
 
-## Let's Connect
+### [Security Research Blog](https://agent1b.github.io/)
 
-[LinkedIn](https://www.linkedin.com/in/michael-baazov-87417823b/) | [GitHub](https://github.com/Agent1b) | michbz@proton.me
+Technical articles covering publicly disclosed vulnerabilities, operating system security, root cause analysis, and defensive considerations.
+
+Selected publications
+
+- [CVE-2026-31431 — CopyFail, Reproducing a Nine-Year Kernel Bug](https://agent1b.github.io/2026/05/11/copyfail-cve-2026-31431.html)
+- [CVE-2026-23669 — A Deep Dive into a Windows Print Spooler Heap Overflow](https://agent1b.github.io/2026/05/01/cve-2026-23669.html)
+
+## Technical Skills
+
+| Category | Technologies |
+|---|---|
+| Operating Systems | Windows, Linux |
+| Programming | Python, C, C#, Assembly, JavaScript, Bash |
+| Security Analysis | Wireshark, Burp Suite, Nmap, Sysmon |
+| Detection Engineering | Sigma, MITRE ATT&CK, IOC Analysis |
+| Virtualization | VMware, VirtualBox |
+| Development | Git, GitHub |
+
+## Education & Certifications
+
+- **Certified Hands-on Cyber Security Specialist + Linux** — KERNELiOS, 506 hours
+- **Cisco CCNA** — In progress
+
+## Responsible Security Research
+
+I conduct security research on systems I own or have explicit authorization to assess.
+
+I follow coordinated vulnerability disclosure practices, work with affected vendors, and keep sensitive technical details confidential until appropriate remediation and disclosure conditions are met.
+
+## Contact
+
+[LinkedIn](https://www.linkedin.com/in/michael-baazov-63571b3b6/) · [Research Website](https://agent1b.github.io/) · [GitHub](https://github.com/Agent1b) · [Email](mailto:michbz@proton.me)
